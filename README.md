@@ -6,8 +6,6 @@
 
 A public library with both of its sides, built with Laravel 11, Blade, Alpine.js and Tailwind CSS v4: the catalogue where readers search and reserve, and the desk where the librarian lends, takes returns and settles fines. Availability is never a stored flag — it is the count of copies not currently on loan, so a return changes the catalogue on the spot. Loan terms come from the reader's profile, renewal is refused while someone is waiting in the hold queue, the fine is worked out at the moment you look at it with its arithmetic shown line by line, and a returned copy promotes the next reader in the queue automatically. Sixty works, a hundred and forty-four copies, forty-five readers and two hundred and twenty loans ship as seed data, rendered from PHP and persisted to `localStorage`, so nothing needs a database.
 
-Live preview: https://template.dev.br/preview/library-laravel/
-
 ## Pages included
 
 17 screens, covering the public catalogue and the authenticated area:
@@ -110,11 +108,7 @@ The same system exists in five stacks, all sharing the screens and the visual id
 - Angular 19: https://github.com/danilo62x/library-angular
 - Static HTML: https://github.com/danilo62x/library-html
 
-The full catalog of free and paid templates is at https://template.dev.br
-
-## Support this project
-
-This template is free and MIT licensed. If it saves you time, you can support the work with a donation at https://template.dev.br/doar?template=library-laravel
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 

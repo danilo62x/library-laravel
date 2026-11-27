@@ -6,8 +6,6 @@
 
 Uma biblioteca pública com os dois lados, feita em Laravel 11, Blade, Alpine.js e Tailwind CSS v4: o acervo onde o leitor busca e reserva, e o balcão onde o bibliotecário empresta, recebe devolução e acerta multa. Disponibilidade nunca é um campo gravado — é a contagem de exemplares sem empréstimo ativo, então uma devolução muda o acervo na hora. O prazo sai do perfil do leitor, a renovação é recusada enquanto alguém espera na fila de reserva, a multa é calculada no instante em que você olha e mostra a memória do cálculo linha a linha, e o exemplar devolvido promove automaticamente o próximo da fila. Sessenta obras, cento e quarenta e quatro exemplares, quarenta e cinco leitores e duzentos e vinte empréstimos vêm como dados de exemplo, gerados em PHP e persistidos em `localStorage`, sem banco de dados nenhum.
 
-Prévia ao vivo: https://template.dev.br/preview/library-laravel/
-
 ## Telas incluídas
 
 17 telas, cobrindo o acervo público e a área autenticada:
@@ -110,11 +108,7 @@ O mesmo sistema existe em cinco stacks, todas com as mesmas telas e a mesma iden
 - Angular 19: https://github.com/danilo62x/library-angular
 - HTML estático: https://github.com/danilo62x/library-html
 
-O catálogo completo de templates grátis e pagos está em https://template.dev.br
-
-## Apoie o projeto
-
-Este template é gratuito e licenciado MIT. Se ele te poupou tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=library-laravel
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
